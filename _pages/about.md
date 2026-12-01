@@ -37,7 +37,7 @@ I am now using this capability to extend the Johns Hopkins Turbulence Databases 
 I received my Ph.D. from Columbia University in 2025, advised by [Prof. Marco G. Giometto](https://www.civil.columbia.edu/content/marco-giovanni-giometto), where I studied the physics of roughness-induced secondary flows in turbulent boundary layers.
 Previously, I earned a Bachelor's and Master's degree in Technology in Aerospace Engineering from IIT Bombay.
 
-<figure class="hero-video wide-media">
+<figure class="hero-video">
   <img src="{{ base_path }}/images/flow-over-cuboids-secondary-flows.jpg"
        alt="Secondary flows transporting pollutants over an array of cuboids">
   <figcaption>
