@@ -17,8 +17,7 @@ redirect_from:
   <h2>Analytical corrections for coarse-grid actuator line simulations</h2>
   <p class="research-meta">
     <strong>Mentors:</strong> <a href="https://engineering.jhu.edu/faculty/charles-meneveau/">Prof. Charles Meneveau</a>, <a href="https://engineering.jhu.edu/faculty/dennice-gayme/">Prof. Dennice Gayme</a><br>
-    <strong>Presented at:</strong> ARROW-SEA 2026, CEAFM&ndash;Burgers&ndash;GWU Symposium 2026, JHU Mechanical Engineering Seminar Series 2026<br>
-    <strong>Upcoming:</strong> APS DFD 2026, Orlando, Florida (November 22)
+    <strong>Presented at:</strong> ARROW-SEA 2026, CEAFM&ndash;Burgers&ndash;GWU Symposium 2026, JHU Mechanical Engineering Seminar Series 2026, APS DFD 2026
   </p>
   <div class="badges">
     <span class="badge badge--new">Manuscript in preparation &middot; Wind Energy Science</span>
